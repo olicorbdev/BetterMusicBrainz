@@ -2,5 +2,6 @@
   "title": "Back in Black",
   "artist": "AC/DC",
   "type": "Album",
-  "date": "1980-07-25"
+  "date": "1980-07-25",
+  "tracks": 10
 }
